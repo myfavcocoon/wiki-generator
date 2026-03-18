@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generated Article</title>
+
+    <!-- MathJax -->
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+
+        h2 {
+            color: #34495e;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+            margin-top: 40px;
+        }
+
+        h3 {
+            color: #2c3e50;
+            margin-top: 25px;
+        }
+
+        div.content-wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            text-align: justify;
+        }
+
+        p { margin-bottom: 15px; }
+
+        .citation {
+            color: #e74c3c;
+            font-weight: bold;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .citation:hover {
+            color: #c0392b;
+        }
+
+        /* RECTANGLE TOOLTIP */
+        .citation:hover::after {
+            content: attr(data-tooltip);
+            position: absolute;
+
+            background: #222;
+            color: #fff;
+
+            padding: 10px 14px;
+            border-radius: 6px;
+
+            font-size: 13px;
+            line-height: 1.4;
+
+            width: 420px;        /* rộng hơn */
+            max-height: 120px;   /* thấp hơn */
+            overflow: hidden;
+
+            white-space: normal;
+
+            z-index: 1000;
+
+            top: 120%;
+            left: 0;
+
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Generated Article</h1>
+
+    <div class="content-wrapper">
+        {{article_html}}
+    </div>
+
+    <script>
+        const snippets = {{snippets_json}};
+
+        document.querySelectorAll('.citation').forEach(span => {
+            const match = span.textContent.match(/\[(\d+(?:\.\d+)?)\]/);
+            if (match) {
+                const id = match[1];
+                const snippet = snippets[id] || 'No snippet available';
+                const truncated = snippet.length > 400 
+                    ? snippet.substring(0, 400) + '...' 
+                    : snippet;
+
+                span.setAttribute('data-tooltip', truncated);
+            }
+        });
+    </script>
+</body>
+</html>

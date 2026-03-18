@@ -1,0 +1,456 @@
+<svg width="4815pt" height="548pt" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events" style="overflow: hidden; "><g id="viewport-20260318232027438" class="svg-pan-zoom_viewport" transform="matrix(0.17173816885994514,0,0,0.17173816885994514,199.99991512948756,349.94374173237503)" style="transform: matrix(0.171738, 0, 0, 0.171738, 200, 349.944);">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 544)">
+<title>WikiPipeline</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-544 4811.47,-544 4811.47,4 -4,4"></polygon>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<polygon fill="lightgray" stroke="black" points="2797.58,-540 2701.88,-540 2701.88,-504 2797.58,-504 2797.58,-540"></polygon>
+<text text-anchor="middle" x="2749.73" y="-517.8" font-family="Times,serif" font-size="14.00">Concept Input</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<polygon fill="lightgray" stroke="black" points="2832.18,-468 2667.28,-468 2667.28,-432 2832.18,-432 2832.18,-468"></polygon>
+<text text-anchor="middle" x="2749.73" y="-445.8" font-family="Times,serif" font-size="14.00">WikiPipeline.run(concept)</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A-&gt;B</title>
+<path fill="none" stroke="black" d="M2749.73,-503.7C2749.73,-496.41 2749.73,-487.73 2749.73,-479.54"></path>
+<polygon fill="black" stroke="black" points="2753.23,-479.62 2749.73,-469.62 2746.23,-479.62 2753.23,-479.62"></polygon>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<polygon fill="lightgray" stroke="black" points="1026.14,-396 873.32,-396 873.32,-360 1026.14,-360 1026.14,-396"></polygon>
+<text text-anchor="middle" x="949.73" y="-373.8" font-family="Times,serif" font-size="14.00">ingest_concept(concept)</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B-&gt;C</title>
+<path fill="none" stroke="black" d="M2666.82,-445.78C2367.56,-434.14 1344.61,-394.36 1037.56,-382.42"></path>
+<polygon fill="black" stroke="black" points="1038.15,-378.94 1028.02,-382.04 1037.88,-385.93 1038.15,-378.94"></polygon>
+</g>
+<!-- I -->
+<g id="node20" class="node">
+<title>I</title>
+<polygon fill="lightgray" stroke="black" points="1713.13,-396 1518.33,-396 1518.33,-360 1713.13,-360 1713.13,-396"></polygon>
+<text text-anchor="middle" x="1615.73" y="-373.8" font-family="Times,serif" font-size="14.00">generate_outline(concept, docs)</text>
+</g>
+<!-- B&#45;&gt;I -->
+<g id="edge19" class="edge">
+<title>B-&gt;I</title>
+<path fill="none" stroke="black" d="M2666.8,-443.88C2465.33,-431.44 1950.12,-399.64 1724.41,-385.71"></path>
+<polygon fill="black" stroke="black" points="1724.94,-382.23 1714.74,-385.11 1724.51,-389.22 1724.94,-382.23"></polygon>
+</g>
+<!-- J -->
+<g id="node25" class="node">
+<title>J</title>
+<polygon fill="lightgray" stroke="black" points="2865.79,-396 2633.67,-396 2633.67,-360 2865.79,-360 2865.79,-396"></polygon>
+<text text-anchor="middle" x="2749.73" y="-373.8" font-family="Times,serif" font-size="14.00">generate_article(concept, outline_text)</text>
+</g>
+<!-- B&#45;&gt;J -->
+<g id="edge24" class="edge">
+<title>B-&gt;J</title>
+<path fill="none" stroke="black" d="M2749.73,-431.7C2749.73,-424.41 2749.73,-415.73 2749.73,-407.54"></path>
+<polygon fill="black" stroke="black" points="2753.23,-407.62 2749.73,-397.62 2746.23,-407.62 2753.23,-407.62"></polygon>
+</g>
+<!-- M -->
+<g id="node37" class="node">
+<title>M</title>
+<polygon fill="lightgray" stroke="black" points="3097.67,-396 2883.79,-396 2883.79,-360 3097.67,-360 3097.67,-396"></polygon>
+<text text-anchor="middle" x="2990.73" y="-373.8" font-family="Times,serif" font-size="14.00">delete_all_vectors() to clear FAISS</text>
+</g>
+<!-- B&#45;&gt;M -->
+<g id="edge36" class="edge">
+<title>B-&gt;M</title>
+<path fill="none" stroke="black" d="M2809.92,-431.52C2843.4,-421.79 2885.26,-409.64 2920.26,-399.47"></path>
+<polygon fill="black" stroke="black" points="2920.81,-402.95 2929.43,-396.8 2918.85,-396.23 2920.81,-402.95"></polygon>
+</g>
+<!-- N -->
+<g id="node38" class="node">
+<title>N</title>
+<polygon fill="lightgray" stroke="black" points="3862.08,-396 3115.38,-396 3115.38,-360 3862.08,-360 3862.08,-396"></polygon>
+<text text-anchor="middle" x="3488.73" y="-373.8" font-family="Times,serif" font-size="14.00">If experiment_name: ExperimentLogger saves concept, outline, article, config to experiments/{name_timestamp}/experiment.json</text>
+</g>
+<!-- B&#45;&gt;N -->
+<g id="edge37" class="edge">
+<title>B-&gt;N</title>
+<path fill="none" stroke="black" d="M2832.35,-441.17C2943.04,-430.69 3142.93,-411.76 3293.14,-397.53"></path>
+<polygon fill="black" stroke="black" points="3293.19,-401.04 3302.81,-396.61 3292.53,-394.07 3293.19,-401.04"></polygon>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<polygon fill="lightgray" stroke="black" points="522.44,-324 349.02,-324 349.02,-288 522.44,-288 522.44,-324"></polygon>
+<text text-anchor="middle" x="435.73" y="-301.8" font-family="Times,serif" font-size="14.00">Tavily search_and_extract()</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C-&gt;D</title>
+<path fill="none" stroke="black" d="M873.06,-366.56C782.78,-354.26 632.67,-333.82 533.95,-320.38"></path>
+<polygon fill="black" stroke="black" points="534.66,-316.94 524.28,-319.06 533.71,-323.88 534.66,-316.94"></polygon>
+</g>
+<!-- E -->
+<g id="node8" class="node">
+<title>E</title>
+<polygon fill="lightgray" stroke="black" points="1024.21,-324 875.25,-324 875.25,-288 1024.21,-288 1024.21,-324"></polygon>
+<text text-anchor="middle" x="949.73" y="-301.8" font-family="Times,serif" font-size="14.00">normalize_documents()</text>
+</g>
+<!-- C&#45;&gt;E -->
+<g id="edge7" class="edge">
+<title>C-&gt;E</title>
+<path fill="none" stroke="black" d="M949.73,-359.7C949.73,-352.41 949.73,-343.73 949.73,-335.54"></path>
+<polygon fill="black" stroke="black" points="953.23,-335.62 949.73,-325.62 946.23,-335.62 953.23,-335.62"></polygon>
+</g>
+<!-- D1 -->
+<g id="node5" class="node">
+<title>D1</title>
+<polygon fill="lightgray" stroke="black" points="145.46,-252 0,-252 0,-216 145.46,-216 145.46,-252"></polygon>
+<text text-anchor="middle" x="72.73" y="-229.8" font-family="Times,serif" font-size="14.00">Run Tavily web search</text>
+</g>
+<!-- D&#45;&gt;D1 -->
+<g id="edge4" class="edge">
+<title>D-&gt;D1</title>
+<path fill="none" stroke="black" d="M348.62,-289.12C295.67,-279.35 226.41,-266.37 156.75,-252.58"></path>
+<polygon fill="black" stroke="black" points="157.55,-249.17 147.06,-250.66 156.18,-256.04 157.55,-249.17"></polygon>
+</g>
+<!-- D2 -->
+<g id="node6" class="node">
+<title>D2</title>
+<polygon fill="lightgray" stroke="black" points="390.28,-252 163.18,-252 163.18,-216 390.28,-216 390.28,-252"></polygon>
+<text text-anchor="middle" x="276.73" y="-229.8" font-family="Times,serif" font-size="14.00">Fetch full-page content for top results</text>
+</g>
+<!-- D&#45;&gt;D2 -->
+<g id="edge5" class="edge">
+<title>D-&gt;D2</title>
+<path fill="none" stroke="black" d="M396.02,-287.52C374.97,-278.25 348.92,-266.78 326.54,-256.93"></path>
+<polygon fill="black" stroke="black" points="328.16,-253.82 317.6,-252.99 325.34,-260.22 328.16,-253.82"></polygon>
+</g>
+<!-- D3 -->
+<g id="node7" class="node">
+<title>D3</title>
+<polygon fill="lightgray" stroke="black" points="779.14,-252 408.32,-252 408.32,-216 779.14,-216 779.14,-252"></polygon>
+<text text-anchor="middle" x="593.73" y="-229.8" font-family="Times,serif" font-size="14.00">Assign doc_id &amp; save raw docs to data/sources/{Concept}.json</text>
+</g>
+<!-- D&#45;&gt;D3 -->
+<g id="edge6" class="edge">
+<title>D-&gt;D3</title>
+<path fill="none" stroke="black" d="M475.19,-287.52C496.1,-278.25 521.99,-266.78 544.24,-256.93"></path>
+<polygon fill="black" stroke="black" points="545.39,-260.25 553.11,-252.99 542.55,-253.85 545.39,-260.25"></polygon>
+</g>
+<!-- E1 -->
+<g id="node9" class="node">
+<title>E1</title>
+<polygon fill="lightgray" stroke="black" points="1102.35,-252 797.11,-252 797.11,-216 1102.35,-216 1102.35,-252"></polygon>
+<text text-anchor="middle" x="949.73" y="-229.8" font-family="Times,serif" font-size="14.00">Clean HTML/text (encoding, ligatures, whitespace)</text>
+</g>
+<!-- E&#45;&gt;E1 -->
+<g id="edge8" class="edge">
+<title>E-&gt;E1</title>
+<path fill="none" stroke="black" d="M949.73,-287.7C949.73,-280.41 949.73,-271.73 949.73,-263.54"></path>
+<polygon fill="black" stroke="black" points="953.23,-263.62 949.73,-253.62 946.23,-263.62 953.23,-263.62"></polygon>
+</g>
+<!-- F -->
+<g id="node10" class="node">
+<title>F</title>
+<polygon fill="lightgray" stroke="black" points="1247.33,-252 1120.13,-252 1120.13,-216 1247.33,-216 1247.33,-252"></polygon>
+<text text-anchor="middle" x="1183.73" y="-229.8" font-family="Times,serif" font-size="14.00">chunk_documents()</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge9" class="edge">
+<title>E-&gt;F</title>
+<path fill="none" stroke="black" d="M1008.17,-287.52C1040.54,-277.83 1080.97,-265.74 1114.87,-255.6"></path>
+<polygon fill="black" stroke="black" points="1115.6,-259.03 1124.17,-252.82 1113.59,-252.33 1115.6,-259.03"></polygon>
+</g>
+<!-- F1 -->
+<g id="node11" class="node">
+<title>F1</title>
+<polygon fill="lightgray" stroke="black" points="893.24,-180 648.22,-180 648.22,-144 893.24,-144 893.24,-180"></polygon>
+<text text-anchor="middle" x="770.73" y="-157.8" font-family="Times,serif" font-size="14.00">Split content into paragraphs/sub-chunks</text>
+</g>
+<!-- F&#45;&gt;F1 -->
+<g id="edge10" class="edge">
+<title>F-&gt;F1</title>
+<path fill="none" stroke="black" d="M1119.8,-217.63C1117.07,-217.06 1114.38,-216.52 1111.73,-216 1043.78,-202.72 967.69,-190.63 904.66,-181.36"></path>
+<polygon fill="black" stroke="black" points="905.35,-177.92 894.95,-179.94 904.33,-184.85 905.35,-177.92"></polygon>
+</g>
+<!-- F2 -->
+<g id="node12" class="node">
+<title>F2</title>
+<polygon fill="lightgray" stroke="black" points="1186.57,-180 910.89,-180 910.89,-144 1186.57,-144 1186.57,-180"></polygon>
+<text text-anchor="middle" x="1048.73" y="-157.8" font-family="Times,serif" font-size="14.00">Attach metadata: doc_id, source, title, concept</text>
+</g>
+<!-- F&#45;&gt;F2 -->
+<g id="edge11" class="edge">
+<title>F-&gt;F2</title>
+<path fill="none" stroke="black" d="M1150.01,-215.52C1132.48,-206.43 1110.86,-195.22 1092.1,-185.49"></path>
+<polygon fill="black" stroke="black" points="1093.85,-182.45 1083.36,-180.96 1090.63,-188.67 1093.85,-182.45"></polygon>
+</g>
+<!-- F3 -->
+<g id="node13" class="node">
+<title>F3</title>
+<polygon fill="lightgray" stroke="black" points="1430.9,-180 1204.56,-180 1204.56,-144 1430.9,-144 1430.9,-180"></polygon>
+<text text-anchor="middle" x="1317.73" y="-157.8" font-family="Times,serif" font-size="14.00">Produce list of chunks for embedding</text>
+</g>
+<!-- F&#45;&gt;F3 -->
+<g id="edge12" class="edge">
+<title>F-&gt;F3</title>
+<path fill="none" stroke="black" d="M1217.2,-215.52C1234.6,-206.43 1256.06,-195.22 1274.68,-185.49"></path>
+<polygon fill="black" stroke="black" points="1276.1,-188.69 1283.35,-180.96 1272.86,-182.49 1276.1,-188.69"></polygon>
+</g>
+<!-- G -->
+<g id="node14" class="node">
+<title>G</title>
+<polygon fill="lightgray" stroke="black" points="1578.88,-180 1448.58,-180 1448.58,-144 1578.88,-144 1578.88,-180"></polygon>
+<text text-anchor="middle" x="1513.73" y="-157.8" font-family="Times,serif" font-size="14.00">embed_documents()</text>
+</g>
+<!-- F&#45;&gt;G -->
+<g id="edge13" class="edge">
+<title>F-&gt;G</title>
+<path fill="none" stroke="black" d="M1247.72,-220.15C1297.03,-210.16 1367.18,-195.75 1437.54,-180.46"></path>
+<polygon fill="black" stroke="black" points="1437.87,-183.97 1446.9,-178.42 1436.38,-177.13 1437.87,-183.97"></polygon>
+</g>
+<!-- G1 -->
+<g id="node15" class="node">
+<title>G1</title>
+<polygon fill="lightgray" stroke="black" points="1523.22,-108 1278.24,-108 1278.24,-72 1523.22,-72 1523.22,-108"></polygon>
+<text text-anchor="middle" x="1400.73" y="-85.8" font-family="Times,serif" font-size="14.00">Use Nomic sentence-transformers model</text>
+</g>
+<!-- G&#45;&gt;G1 -->
+<g id="edge14" class="edge">
+<title>G-&gt;G1</title>
+<path fill="none" stroke="black" d="M1485.51,-143.52C1471.24,-134.68 1453.74,-123.84 1438.35,-114.3"></path>
+<polygon fill="black" stroke="black" points="1440.22,-111.35 1429.88,-109.06 1436.54,-117.3 1440.22,-111.35"></polygon>
+</g>
+<!-- H -->
+<g id="node16" class="node">
+<title>H</title>
+<polygon fill="lightgray" stroke="black" points="1714.46,-108 1541,-108 1541,-72 1714.46,-72 1714.46,-108"></polygon>
+<text text-anchor="middle" x="1627.73" y="-85.8" font-family="Times,serif" font-size="14.00">faiss_client.upsert_chunks()</text>
+</g>
+<!-- G&#45;&gt;H -->
+<g id="edge15" class="edge">
+<title>G-&gt;H</title>
+<path fill="none" stroke="black" d="M1542.2,-143.52C1556.73,-134.6 1574.59,-123.63 1590.22,-114.03"></path>
+<polygon fill="black" stroke="black" points="1591.64,-117.27 1598.33,-109.05 1587.98,-111.3 1591.64,-117.27"></polygon>
+</g>
+<!-- H1 -->
+<g id="node17" class="node">
+<title>H1</title>
+<polygon fill="lightgray" stroke="black" points="1499.4,-36 1336.06,-36 1336.06,0 1499.4,0 1499.4,-36"></polygon>
+<text text-anchor="middle" x="1417.73" y="-13.8" font-family="Times,serif" font-size="14.00">L2-normalize embeddings</text>
+</g>
+<!-- H&#45;&gt;H1 -->
+<g id="edge16" class="edge">
+<title>H-&gt;H1</title>
+<path fill="none" stroke="black" d="M1575.28,-71.52C1546.61,-61.96 1510.89,-50.05 1480.72,-40"></path>
+<polygon fill="black" stroke="black" points="1481.9,-36.7 1471.31,-36.86 1479.69,-43.34 1481.9,-36.7"></polygon>
+</g>
+<!-- H2 -->
+<g id="node18" class="node">
+<title>H2</title>
+<polygon fill="lightgray" stroke="black" points="1738,-36 1517.46,-36 1517.46,0 1738,0 1738,-36"></polygon>
+<text text-anchor="middle" x="1627.73" y="-13.8" font-family="Times,serif" font-size="14.00">Upsert into FAISS in-memory index</text>
+</g>
+<!-- H&#45;&gt;H2 -->
+<g id="edge17" class="edge">
+<title>H-&gt;H2</title>
+<path fill="none" stroke="black" d="M1627.73,-71.7C1627.73,-64.41 1627.73,-55.73 1627.73,-47.54"></path>
+<polygon fill="black" stroke="black" points="1631.23,-47.62 1627.73,-37.62 1624.23,-47.62 1631.23,-47.62"></polygon>
+</g>
+<!-- H3 -->
+<g id="node19" class="node">
+<title>H3</title>
+<polygon fill="lightgray" stroke="black" points="2081.85,-36 1755.61,-36 1755.61,0 2081.85,0 2081.85,-36"></polygon>
+<text text-anchor="middle" x="1918.73" y="-13.8" font-family="Times,serif" font-size="14.00">Store metadata: text, source, doc_id, chunk_id, concept</text>
+</g>
+<!-- H&#45;&gt;H3 -->
+<g id="edge18" class="edge">
+<title>H-&gt;H3</title>
+<path fill="none" stroke="black" d="M1700.41,-71.52C1741.28,-61.68 1792.49,-49.37 1835.03,-39.13"></path>
+<polygon fill="black" stroke="black" points="1835.84,-42.54 1844.75,-36.8 1834.21,-35.73 1835.84,-42.54"></polygon>
+</g>
+<!-- I1 -->
+<g id="node21" class="node">
+<title>I1</title>
+<polygon fill="lightgray" stroke="black" points="1273.25,-324 1042.21,-324 1042.21,-288 1273.25,-288 1273.25,-324"></polygon>
+<text text-anchor="middle" x="1157.73" y="-301.8" font-family="Times,serif" font-size="14.00">Build prompt with up to 5 source docs</text>
+</g>
+<!-- I&#45;&gt;I1 -->
+<g id="edge20" class="edge">
+<title>I-&gt;I1</title>
+<path fill="none" stroke="black" d="M1518.04,-362.07C1449.45,-351.59 1357.11,-337.47 1283.09,-326.16"></path>
+<polygon fill="black" stroke="black" points="1283.75,-322.72 1273.33,-324.67 1282.69,-329.64 1283.75,-322.72"></polygon>
+</g>
+<!-- I2 -->
+<g id="node22" class="node">
+<title>I2</title>
+<polygon fill="lightgray" stroke="black" points="1504.47,-324 1290.99,-324 1290.99,-288 1504.47,-288 1504.47,-324"></polygon>
+<text text-anchor="middle" x="1397.73" y="-301.8" font-family="Times,serif" font-size="14.00">Call LLM via llm_client.generate()</text>
+</g>
+<!-- I&#45;&gt;I2 -->
+<g id="edge21" class="edge">
+<title>I-&gt;I2</title>
+<path fill="none" stroke="black" d="M1561.28,-359.52C1531.39,-349.92 1494.11,-337.95 1462.7,-327.86"></path>
+<polygon fill="black" stroke="black" points="1463.89,-324.57 1453.3,-324.84 1461.75,-331.23 1463.89,-324.57"></polygon>
+</g>
+<!-- I3 -->
+<g id="node23" class="node">
+<title>I3</title>
+<polygon fill="lightgray" stroke="black" points="1709.27,-324 1522.19,-324 1522.19,-288 1709.27,-288 1709.27,-324"></polygon>
+<text text-anchor="middle" x="1615.73" y="-301.8" font-family="Times,serif" font-size="14.00">Return Markdown-like outline</text>
+</g>
+<!-- I&#45;&gt;I3 -->
+<g id="edge22" class="edge">
+<title>I-&gt;I3</title>
+<path fill="none" stroke="black" d="M1615.73,-359.7C1615.73,-352.41 1615.73,-343.73 1615.73,-335.54"></path>
+<polygon fill="black" stroke="black" points="1619.23,-335.62 1615.73,-325.62 1612.23,-335.62 1619.23,-335.62"></polygon>
+</g>
+<!-- I4 -->
+<g id="node24" class="node">
+<title>I4</title>
+<polygon fill="lightgray" stroke="black" points="1984.18,-324 1727.28,-324 1727.28,-288 1984.18,-288 1984.18,-324"></polygon>
+<text text-anchor="middle" x="1855.73" y="-301.8" font-family="Times,serif" font-size="14.00">Save to data/outputs/outlines/{concept}.txt</text>
+</g>
+<!-- I&#45;&gt;I4 -->
+<g id="edge23" class="edge">
+<title>I-&gt;I4</title>
+<path fill="none" stroke="black" d="M1675.67,-359.52C1708.87,-349.83 1750.34,-337.74 1785.1,-327.6"></path>
+<polygon fill="black" stroke="black" points="1786.06,-330.97 1794.68,-324.81 1784.1,-324.25 1786.06,-330.97"></polygon>
+</g>
+<!-- J1 -->
+<g id="node26" class="node">
+<title>J1</title>
+<polygon fill="lightgray" stroke="black" points="2183.75,-324 2001.71,-324 2001.71,-288 2183.75,-288 2183.75,-324"></polygon>
+<text text-anchor="middle" x="2092.73" y="-301.8" font-family="Times,serif" font-size="14.00">Parse outline into subsections</text>
+</g>
+<!-- J&#45;&gt;J1 -->
+<g id="edge25" class="edge">
+<title>J-&gt;J1</title>
+<path fill="none" stroke="black" d="M2633.43,-368.44C2523.2,-359.75 2352.74,-344.82 2195.54,-324.32"></path>
+<polygon fill="black" stroke="black" points="2196.11,-320.87 2185.74,-323.03 2195.2,-327.81 2196.11,-320.87"></polygon>
+</g>
+<!-- J2 -->
+<g id="node27" class="node">
+<title>J2</title>
+<polygon fill="lightgray" stroke="black" points="2560.16,-324 2201.3,-324 2201.3,-288 2560.16,-288 2560.16,-324"></polygon>
+<text text-anchor="middle" x="2380.73" y="-301.8" font-family="Times,serif" font-size="14.00">For each subsection: semantic retrieval via retrieve_context()</text>
+</g>
+<!-- J&#45;&gt;J2 -->
+<g id="edge26" class="edge">
+<title>J-&gt;J2</title>
+<path fill="none" stroke="black" d="M2657.57,-359.52C2604.74,-349.5 2538.32,-336.89 2483.77,-326.55"></path>
+<polygon fill="black" stroke="black" points="2484.64,-323.15 2474.16,-324.72 2483.34,-330.03 2484.64,-323.15"></polygon>
+</g>
+<!-- J3 -->
+<g id="node28" class="node">
+<title>J3</title>
+<polygon fill="lightgray" stroke="black" points="2920.83,-324 2578.62,-324 2578.62,-288 2920.83,-288 2920.83,-324"></polygon>
+<text text-anchor="middle" x="2749.73" y="-301.8" font-family="Times,serif" font-size="14.00">Build focused section prompt &amp; call LLM to write section</text>
+</g>
+<!-- J&#45;&gt;J3 -->
+<g id="edge27" class="edge">
+<title>J-&gt;J3</title>
+<path fill="none" stroke="black" d="M2749.73,-359.7C2749.73,-352.41 2749.73,-343.73 2749.73,-335.54"></path>
+<polygon fill="black" stroke="black" points="2753.23,-335.62 2749.73,-325.62 2746.23,-335.62 2753.23,-335.62"></polygon>
+</g>
+<!-- J4 -->
+<g id="node29" class="node">
+<title>J4</title>
+<polygon fill="lightgray" stroke="black" points="3300.22,-324 2939.23,-324 2939.23,-288 3300.22,-288 3300.22,-324"></polygon>
+<text text-anchor="middle" x="3119.73" y="-301.8" font-family="Times,serif" font-size="14.00">Map local citations -&gt; global citations using CitationManager</text>
+</g>
+<!-- J&#45;&gt;J4 -->
+<g id="edge28" class="edge">
+<title>J-&gt;J4</title>
+<path fill="none" stroke="black" d="M2842.14,-359.52C2895.11,-349.5 2961.72,-336.89 3016.41,-326.55"></path>
+<polygon fill="black" stroke="black" points="3016.87,-330.02 3026.05,-324.72 3015.57,-323.14 3016.87,-330.02"></polygon>
+</g>
+<!-- J5 -->
+<g id="node30" class="node">
+<title>J5</title>
+<polygon fill="lightgray" stroke="black" points="3607.62,-324 3317.84,-324 3317.84,-288 3607.62,-288 3607.62,-324"></polygon>
+<text text-anchor="middle" x="3462.73" y="-301.8" font-family="Times,serif" font-size="14.00">Concatenate all sections + append ## References</text>
+</g>
+<!-- J&#45;&gt;J5 -->
+<g id="edge29" class="edge">
+<title>J-&gt;J5</title>
+<path fill="none" stroke="black" d="M2866.14,-360.96C2869.03,-360.63 2871.9,-360.31 2874.73,-360 3063.47,-339.35 3114.16,-342.49 3306.3,-324.22"></path>
+<polygon fill="black" stroke="black" points="3306.52,-327.71 3316.14,-323.27 3305.86,-320.74 3306.52,-327.71"></polygon>
+</g>
+<!-- K -->
+<g id="node31" class="node">
+<title>K</title>
+<polygon fill="lightgray" stroke="black" points="3951.57,-324 3625.89,-324 3625.89,-288 3951.57,-288 3951.57,-324"></polygon>
+<text text-anchor="middle" x="3788.73" y="-301.8" font-family="Times,serif" font-size="14.00">Write Markdown to data/outputs/articles/{concept}.md</text>
+</g>
+<!-- J&#45;&gt;K -->
+<g id="edge30" class="edge">
+<title>J-&gt;K</title>
+<path fill="none" stroke="black" d="M2866.13,-360.83C2869.02,-360.54 2871.89,-360.26 2874.73,-360 3199.81,-330.07 3285.54,-347.83 3614.48,-324.14"></path>
+<polygon fill="black" stroke="black" points="3614.56,-327.64 3624.28,-323.42 3614.05,-320.66 3614.56,-327.64"></polygon>
+</g>
+<!-- L -->
+<g id="node32" class="node">
+<title>L</title>
+<polygon fill="lightgray" stroke="black" points="4204.35,-324 3969.11,-324 3969.11,-288 4204.35,-288 4204.35,-324"></polygon>
+<text text-anchor="middle" x="4086.73" y="-301.8" font-family="Times,serif" font-size="14.00">generate_article_html(article, snippets)</text>
+</g>
+<!-- J&#45;&gt;L -->
+<g id="edge31" class="edge">
+<title>J-&gt;L</title>
+<path fill="none" stroke="black" d="M2866.13,-360.77C2869.02,-360.5 2871.89,-360.24 2874.73,-360 3352.19,-319.72 3477.53,-363.64 3957.33,-324.23"></path>
+<polygon fill="black" stroke="black" points="3957.54,-327.73 3967.22,-323.41 3956.96,-320.75 3957.54,-327.73"></polygon>
+</g>
+<!-- L1 -->
+<g id="node33" class="node">
+<title>L1</title>
+<polygon fill="lightgray" stroke="black" points="3741.24,-252 3400.22,-252 3400.22,-216 3741.24,-216 3741.24,-252"></polygon>
+<text text-anchor="middle" x="3570.73" y="-229.8" font-family="Times,serif" font-size="14.00">Convert Markdown → HTML (headings, paragraphs, etc.)</text>
+</g>
+<!-- L&#45;&gt;L1 -->
+<g id="edge32" class="edge">
+<title>L-&gt;L1</title>
+<path fill="none" stroke="black" d="M3968.67,-288.98C3891.96,-278.58 3791.57,-264.96 3710.82,-254"></path>
+<polygon fill="black" stroke="black" points="3711.44,-250.56 3701.06,-252.68 3710.5,-257.49 3711.44,-250.56"></polygon>
+</g>
+<!-- L2 -->
+<g id="node34" class="node">
+<title>L2</title>
+<polygon fill="lightgray" stroke="black" points="4092.34,-252 3759.12,-252 3759.12,-216 4092.34,-216 4092.34,-252"></polygon>
+<text text-anchor="middle" x="3925.73" y="-229.8" font-family="Times,serif" font-size="14.00">Replace citations with &lt;span class="citation"&gt;…&lt;/span&gt;</text>
+</g>
+<!-- L&#45;&gt;L2 -->
+<g id="edge33" class="edge">
+<title>L-&gt;L2</title>
+<path fill="none" stroke="black" d="M4046.52,-287.52C4025.21,-278.25 3998.83,-266.78 3976.16,-256.93"></path>
+<polygon fill="black" stroke="black" points="3977.66,-253.76 3967.1,-252.99 3974.87,-260.18 3977.66,-253.76"></polygon>
+</g>
+<!-- L3 -->
+<g id="node35" class="node">
+<title>L3</title>
+<polygon fill="lightgray" stroke="black" points="4385.59,-252 4109.87,-252 4109.87,-216 4385.59,-216 4385.59,-252"></polygon>
+<text text-anchor="middle" x="4247.73" y="-229.8" font-family="Times,serif" font-size="14.00">Inject snippets_json into article_template.html</text>
+</g>
+<!-- L&#45;&gt;L3 -->
+<g id="edge34" class="edge">
+<title>L-&gt;L3</title>
+<path fill="none" stroke="black" d="M4126.94,-287.52C4148.25,-278.25 4174.63,-266.78 4197.3,-256.93"></path>
+<polygon fill="black" stroke="black" points="4198.59,-260.18 4206.36,-252.99 4195.8,-253.76 4198.59,-260.18"></polygon>
+</g>
+<!-- L4 -->
+<g id="node36" class="node">
+<title>L4</title>
+<polygon fill="lightgray" stroke="black" points="4807.47,-252 4403.99,-252 4403.99,-216 4807.47,-216 4807.47,-252"></polygon>
+<text text-anchor="middle" x="4605.73" y="-229.8" font-family="Times,serif" font-size="14.00">Save final HTML with styled layout + hoverable citations + MathJax</text>
+</g>
+<!-- L&#45;&gt;L4 -->
+<g id="edge35" class="edge">
+<title>L-&gt;L4</title>
+<path fill="none" stroke="black" d="M4204.82,-289.07C4282.1,-278.65 4383.47,-264.98 4464.94,-253.99"></path>
+<polygon fill="black" stroke="black" points="4465.35,-257.47 4474.79,-252.66 4464.42,-250.53 4465.35,-257.47"></polygon>
+</g>
+</g>
+</g></svg>
