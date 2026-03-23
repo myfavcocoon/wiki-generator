@@ -5,7 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Generated Article</title>
 
-    <!-- MathJax -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']]
+            },
+            svg: {
+                fontCache: 'global'
+            }
+        };
+    </script>
+
     <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
     <style>
@@ -49,6 +60,12 @@
 
         p { margin-bottom: 15px; }
 
+        .references, 
+        .references p, 
+        .references li {
+            text-align: left !important;
+        }
+
         .citation {
             color: #e74c3c;
             font-weight: bold;
@@ -60,7 +77,6 @@
             color: #c0392b;
         }
 
-        /* RECTANGLE TOOLTIP */
         .citation:hover::after {
             content: attr(data-tooltip);
             position: absolute;
@@ -74,8 +90,8 @@
             font-size: 13px;
             line-height: 1.4;
 
-            width: 420px;        /* rộng hơn */
-            max-height: 120px;   /* thấp hơn */
+            width: 420px;
+            max-height: 120px;
             overflow: hidden;
 
             white-space: normal;
@@ -105,6 +121,7 @@
             if (match) {
                 const id = match[1];
                 const snippet = snippets[id] || 'No snippet available';
+
                 const truncated = snippet.length > 400 
                     ? snippet.substring(0, 400) + '...' 
                     : snippet;
@@ -112,6 +129,10 @@
                 span.setAttribute('data-tooltip', truncated);
             }
         });
+
+        if (window.MathJax && window.MathJax.typeset) {
+            MathJax.typeset();
+        }
     </script>
 </body>
 </html>

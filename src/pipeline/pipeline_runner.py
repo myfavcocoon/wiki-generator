@@ -1,3 +1,6 @@
+from datetime import datetime
+from time import perf_counter
+
 from outline_generation.outline_generator import generate_outline
 from article_generation.article_generator import generate_article
 from retrieval.ingest_pipeline import ingest_concept
@@ -18,6 +21,9 @@ class WikiPipeline:
         skip_outline=False,
         skip_article=False
     ):
+        start_time = datetime.now()
+        start_counter = perf_counter()
+        print(f"Pipeline started at: {start_time.strftime('%Y-%m-%d %H:%M:%S')}")
 
         logger = None
         if experiment_name:
@@ -63,3 +69,8 @@ class WikiPipeline:
         if logger:
             logger.save(concept, outline, article)
             print(f"Experiment saved to {logger.path}")
+
+        end_time = datetime.now()
+        elapsed_seconds = perf_counter() - start_counter
+        print(f"Pipeline finished at: {end_time.strftime('%Y-%m-%d %H:%M:%S')}")
+        print(f"Total runtime: {elapsed_seconds:.2f} seconds")

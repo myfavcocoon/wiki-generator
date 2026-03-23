@@ -43,5 +43,4 @@ def search_and_extract(query, k=5):
 
     for i, doc in enumerate(docs, start=1):
         doc["doc_id"] = i
-
     return docs

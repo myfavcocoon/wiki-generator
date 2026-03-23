@@ -1,4 +1,4 @@
-﻿import numpy as np
+import numpy as np
 import faiss
 
 from embedding.nomic_embedding import embed_query
